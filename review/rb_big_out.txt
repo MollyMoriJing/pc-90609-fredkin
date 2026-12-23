@@ -1,0 +1,18 @@
+s=4 N=9 words=134217728 components=72100616 markfree=529448
+        5.50 real         5.44 user         0.04 sys
+           569999360  maximum resident set size
+s=5 N=8 words=100000000 components=65046222 markfree=792402
+        3.30 real         3.27 user         0.02 sys
+           426065920  maximum resident set size
+s=7 N=7 words=105413504 components=80998792 markfree=1654072
+        3.17 real         3.13 user         0.02 sys
+           449216512  maximum resident set size
+s=2 N=14 words=268435456 components=29713012 markfree=34802
+       22.98 real        22.83 user         0.13 sys
+          1128071168  maximum resident set size
+s=8 N=7 words=268435456 components=213507120 markfree=4207792
+        7.71 real         7.60 user         0.10 sys
+          1141407744  maximum resident set size
+s=3 N=11 words=362797056 components=126360080 markfree=359444
+       19.80 real        19.57 user         0.18 sys
+          1534033920  maximum resident set size

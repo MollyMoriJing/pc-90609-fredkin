@@ -1,0 +1,82 @@
+== Theorem 6, Proposition 7 and the stack method, on every word (Python brute force; writes counts_py.txt)
+s=1 N=3: components=4 mark-free=4  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=4: components=6 mark-free=6  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=5: components=6 mark-free=6  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=6: components=8 mark-free=8  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=7: components=8 mark-free=8  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=8: components=10 mark-free=10  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=9: components=10 mark-free=10  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=10: components=12 mark-free=12  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=11: components=12 mark-free=12  Theorem 6, Prop. 7 and stack-method checks: OK
+s=1 N=12: components=14 mark-free=14  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=3: components=44 mark-free=20  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=4: components=150 mark-free=42  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=5: components=484 mark-free=76  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=6: components=1672 mark-free=158  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=7: components=5524 mark-free=284  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=8: components=19088 mark-free=590  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=9: components=63932 mark-free=1092  Theorem 6, Prop. 7 and stack-method checks: OK
+s=2 N=10: components=220512 mark-free=2266  Theorem 6, Prop. 7 and stack-method checks: OK
+s=3 N=3: components=168 mark-free=60  Theorem 6, Prop. 7 and stack-method checks: OK
+s=3 N=4: components=914 mark-free=182  Theorem 6, Prop. 7 and stack-method checks: OK
+s=3 N=5: components=4870 mark-free=514  Theorem 6, Prop. 7 and stack-method checks: OK
+s=3 N=6: components=26678 mark-free=1568  Theorem 6, Prop. 7 and stack-method checks: OK
+s=3 N=7: components=143752 mark-free=4504  Theorem 6, Prop. 7 and stack-method checks: OK
+ALL LABEL CHECKS OK
+== Larger cases with the C transliteration of the brute force (writes brute_c_large.txt)
+s=2 N=11 components=742756 zero_modes=4284
+s=2 N=12 components=2557264 zero_modes=8826
+s=3 N=8 components=787000 zero_modes=13730
+s=3 N=9 components=4259830 zero_modes=40126
+s=4 N=6 components=174566 zero_modes=8498
+s=4 N=7 components=1295544 zero_modes=33240
+s=4 N=8 components=9693622 zero_modes=134130
+s=5 N=6 components=726412 zero_modes=31952
+s=5 N=7 components=6856808 zero_modes=157608
+s=6 N=6 components=2294588 zero_modes=94718
+s=2 N=13 components=8640732 zero_modes=16948
+== Formulas D_s(N) and C_s(N) against the counts produced above
+Theorem 8: tr T^n = closed form (s<=7, n<=24) and both forms of C_s(N) agree (s<=7, N<=22): OK
+counts_py.txt: s=1 N=3: C formula 4 vs brute 4; D formula 4 vs brute 4 -> OK
+counts_py.txt: s=1 N=4: C formula 6 vs brute 6; D formula 6 vs brute 6 -> OK
+counts_py.txt: s=1 N=5: C formula 6 vs brute 6; D formula 6 vs brute 6 -> OK
+counts_py.txt: s=1 N=6: C formula 8 vs brute 8; D formula 8 vs brute 8 -> OK
+counts_py.txt: s=1 N=7: C formula 8 vs brute 8; D formula 8 vs brute 8 -> OK
+counts_py.txt: s=1 N=8: C formula 10 vs brute 10; D formula 10 vs brute 10 -> OK
+counts_py.txt: s=1 N=9: C formula 10 vs brute 10; D formula 10 vs brute 10 -> OK
+counts_py.txt: s=1 N=10: C formula 12 vs brute 12; D formula 12 vs brute 12 -> OK
+counts_py.txt: s=1 N=11: C formula 12 vs brute 12; D formula 12 vs brute 12 -> OK
+counts_py.txt: s=1 N=12: C formula 14 vs brute 14; D formula 14 vs brute 14 -> OK
+counts_py.txt: s=2 N=3: C formula 44 vs brute 44; D formula 20 vs brute 20 -> OK
+counts_py.txt: s=2 N=4: C formula 150 vs brute 150; D formula 42 vs brute 42 -> OK
+counts_py.txt: s=2 N=5: C formula 484 vs brute 484; D formula 76 vs brute 76 -> OK
+counts_py.txt: s=2 N=6: C formula 1672 vs brute 1672; D formula 158 vs brute 158 -> OK
+counts_py.txt: s=2 N=7: C formula 5524 vs brute 5524; D formula 284 vs brute 284 -> OK
+counts_py.txt: s=2 N=8: C formula 19088 vs brute 19088; D formula 590 vs brute 590 -> OK
+counts_py.txt: s=2 N=9: C formula 63932 vs brute 63932; D formula 1092 vs brute 1092 -> OK
+counts_py.txt: s=2 N=10: C formula 220512 vs brute 220512; D formula 2266 vs brute 2266 -> OK
+counts_py.txt: s=3 N=3: C formula 168 vs brute 168; D formula 60 vs brute 60 -> OK
+counts_py.txt: s=3 N=4: C formula 914 vs brute 914; D formula 182 vs brute 182 -> OK
+counts_py.txt: s=3 N=5: C formula 4870 vs brute 4870; D formula 514 vs brute 514 -> OK
+counts_py.txt: s=3 N=6: C formula 26678 vs brute 26678; D formula 1568 vs brute 1568 -> OK
+counts_py.txt: s=3 N=7: C formula 143752 vs brute 143752; D formula 4504 vs brute 4504 -> OK
+brute_c_large.txt: s=2 N=11: C formula 742756 vs brute 742756; D formula 4284 vs brute 4284 -> OK
+brute_c_large.txt: s=2 N=12: C formula 2557264 vs brute 2557264; D formula 8826 vs brute 8826 -> OK
+brute_c_large.txt: s=3 N=8: C formula 787000 vs brute 787000; D formula 13730 vs brute 13730 -> OK
+brute_c_large.txt: s=3 N=9: C formula 4259830 vs brute 4259830; D formula 40126 vs brute 40126 -> OK
+brute_c_large.txt: s=4 N=6: C formula 174566 vs brute 174566; D formula 8498 vs brute 8498 -> OK
+brute_c_large.txt: s=4 N=7: C formula 1295544 vs brute 1295544; D formula 33240 vs brute 33240 -> OK
+brute_c_large.txt: s=4 N=8: C formula 9693622 vs brute 9693622; D formula 134130 vs brute 134130 -> OK
+brute_c_large.txt: s=5 N=6: C formula 726412 vs brute 726412; D formula 31952 vs brute 31952 -> OK
+brute_c_large.txt: s=5 N=7: C formula 6856808 vs brute 6856808; D formula 157608 vs brute 157608 -> OK
+brute_c_large.txt: s=6 N=6: C formula 2294588 vs brute 2294588; D formula 94718 vs brute 94718 -> OK
+brute_c_large.txt: s=2 N=13: C formula 8640732 vs brute 8640732; D formula 16948 vs brute 16948 -> OK
+34 (s,N) pairs compared; ALL FORMULA CHECKS OK
+Problem-table values: D_2(3..8) = [20, 42, 76, 158, 284, 590]  D_3(3..6) = [60, 182, 514, 1568]
+Selected D_s(N), N=3..16:
+  s=2: [20, 42, 76, 158, 284, 590, 1092, 2266, 4284, 8826, 16948, 34802, 67364, 137794]
+  s=3: [60, 182, 514, 1568, 4504, 13730, 40126, 122036, 359444, 1090454, 3226010, 9770960, 28980464, 87665042]
+  s=4: [136, 546, 2104, 8498, 33240, 134130, 529448, 2133122, 8452056, 34009858, 135043784, 542920290, 2158634152, 8672679842]
+real 29.72
+user 28.91
+sys 0.47

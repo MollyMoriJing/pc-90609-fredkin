@@ -1,0 +1,45 @@
+== A: BFS brute force (independent of rb.c) and label check
+s=1 N=3: components=4 markfree=4  C_formula=4 D_formula=4  label_const=True label_distinct=True
+s=1 N=4: components=6 markfree=6  C_formula=6 D_formula=6  label_const=True label_distinct=True
+s=1 N=5: components=6 markfree=6  C_formula=6 D_formula=6  label_const=True label_distinct=True
+s=1 N=6: components=8 markfree=8  C_formula=8 D_formula=8  label_const=True label_distinct=True
+s=1 N=7: components=8 markfree=8  C_formula=8 D_formula=8  label_const=True label_distinct=True
+s=1 N=8: components=10 markfree=10  C_formula=10 D_formula=10  label_const=True label_distinct=True
+s=2 N=3: components=44 markfree=20  C_formula=44 D_formula=20  label_const=True label_distinct=True
+s=2 N=4: components=150 markfree=42  C_formula=150 D_formula=42  label_const=True label_distinct=True
+s=2 N=5: components=484 markfree=76  C_formula=484 D_formula=76  label_const=True label_distinct=True
+s=2 N=6: components=1672 markfree=158  C_formula=1672 D_formula=158  label_const=True label_distinct=True
+s=2 N=7: components=5524 markfree=284  C_formula=5524 D_formula=284  label_const=True label_distinct=True
+s=2 N=8: components=19088 markfree=590  C_formula=19088 D_formula=590  label_const=True label_distinct=True
+s=3 N=3: components=168 markfree=60  C_formula=168 D_formula=60  label_const=True label_distinct=True
+s=3 N=4: components=914 markfree=182  C_formula=914 D_formula=182  label_const=True label_distinct=True
+s=3 N=5: components=4870 markfree=514  C_formula=4870 D_formula=514  label_const=True label_distinct=True
+s=3 N=6: components=26678 markfree=1568  C_formula=26678 D_formula=1568  label_const=True label_distinct=True
+s=4 N=3: components=424 markfree=136  C_formula=424 D_formula=136  label_const=True label_distinct=True
+s=4 N=4: components=3162 markfree=546  C_formula=3162 D_formula=546  label_const=True label_distinct=True
+s=4 N=5: components=23320 markfree=2104  C_formula=23320 D_formula=2104  label_const=True label_distinct=True
+s=5 N=3: components=860 markfree=260  C_formula=860 D_formula=260  label_const=True label_distinct=True
+s=5 N=4: components=8142 markfree=1302  C_formula=8142 D_formula=1302  label_const=True label_distinct=True
+== B: F_s(n) recurrence vs sympy closed form vs tr T^n
+F checks ok
+== C: Lemma 1 random orders + stack method
+Lemma 1: 24000 random-order runs, all agree
+== D: Lemma 3 and the (I3) W-change claims, exhaustive small cases
+Lemma 3 / I3: 347424 (word, move) pairs, all as claimed
+  (beta=b1, beta=b2, x up, dW) -> count: {(False, False, False, 0): 1480, (False, False, True, 0): 1480, (False, True, False, 0): 292, (False, True, True, 2): 292, (True, False, False, -2): 292, (True, False, True, 0): 292}
+== E: Proposition 5 explicit hop sequences and constructive normal form
+Prop 5 (iv),(v): 70040 (c,t,N) cases, hop sequences valid and land on the claimed block words
+Prop 5 (i)-(iii): 2652 random words reduced to a block word by valid moves: ok
+== formulas: D and C for a grid (used later vs rb.c)
+s=1: D=[4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18]
+s=2: D=[20, 42, 76, 158, 284, 590, 1092, 2266, 4284, 8826, 16948, 34802, 67364, 137794]
+s=3: D=[60, 182, 514, 1568, 4504, 13730, 40126, 122036, 359444, 1090454, 3226010, 9770960, 28980464, 87665042]
+s=4: D=[136, 546, 2104, 8498, 33240, 134130, 529448, 2133122, 8452056, 34009858, 135043784, 542920290, 2158634152, 8672679842]
+s=5: D=[260, 1302, 6350, 31952, 157608, 792402, 3929938, 19738052, 98114028, 492394342, 2450741878, 12292530192, 61232292368, 307005141842]
+s=6: D=[444, 2666, 15716, 94718, 563156, 3391790, 20238668, 121805402, 727916980, 4378624250, 26189674012, 157478998322, 942447592684, 5665360246274]
+s=7: D=[700, 4902, 33866, 237848, 1654072, 11610650, 80949510, 567915196, 3963863412, 27798529278, 194146744706, 1361175903824, 9510397745392, 66664368918226]
+s=8: D=[1040, 8322, 65904, 528578, 4207792, 33733570, 269048144, 2156053506, 17210308272, 137877020162, 1101103873168, 8819437671298, 70454914240592, 564229882787970]
+s=9: D=[1476, 13286, 118614, 1069688, 9590088, 86454650, 776231706, 6995456732, 62849603724, 566275674782, 5089524788382, 45849144872144, 412179113602320, 3712672164081746]
+s=10: D=[2020, 20202, 200700, 2010302, 20040716, 200677102, 2002897876, 20050682202, 200225120556, 2004050682362, 20018406938756, 200337384355762, 2001556868477236, 20028908812927362]
+s=2: C=[44, 150, 484, 1672, 5524, 19088, 63932, 220512, 742756, 2557264, 8640732, 29713012, 100586444, 345563628]
+s=3: C=[168, 914, 4870, 26678, 143752, 787000, 4259830, 23301064, 126360080, 690738010, 3749819726, 20488712054, 111303199568, 607942800536]

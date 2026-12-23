@@ -1,0 +1,10 @@
+work/
+problem_page_dump.txt
+issue.md
+issue_body.md
+__pycache__/
+*.pyc
+code/brute_c
+code/counts_py.txt
+code/brute_c_large.txt
+review/rb

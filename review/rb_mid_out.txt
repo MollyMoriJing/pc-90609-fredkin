@@ -1,0 +1,16 @@
+s=6 N=7 words=35831808 components=26273996 markfree=563156 | labelcheck: const_violations=0 distinct_labels=26273996 (=components? yes) prop7_mismatch=0
+s=9 N=6 words=34012224 components=28625456 markfree=1069688 | labelcheck: const_violations=0 distinct_labels=28625456 (=components? yes) prop7_mismatch=0
+s=3 N=10 words=60466176 components=23301064 markfree=122036 | labelcheck: const_violations=0 distinct_labels=23301064 (=components? yes) prop7_mismatch=0
+s=2 N=13 words=67108864 components=8640732 markfree=16948 | labelcheck: const_violations=0 distinct_labels=8640732 (=components? yes) prop7_mismatch=0
+s=11 N=3 words=10648 components=9944 markfree=2684 | labelcheck: const_violations=0 distinct_labels=9944 (=components? yes) prop7_mismatch=0
+s=11 N=4 words=234256 components=213666 markfree=29526 | labelcheck: const_violations=0 distinct_labels=213666 (=components? yes) prop7_mismatch=0
+s=11 N=5 words=5153632 components=4584646 markfree=323026 | labelcheck: const_violations=0 distinct_labels=4584646 (=components? yes) prop7_mismatch=0
+s=12 N=3 words=13824 components=12984 markfree=3480 | labelcheck: const_violations=0 distinct_labels=12984 (=components? yes) prop7_mismatch=0
+s=12 N=4 words=331776 components=304970 markfree=41762 | labelcheck: const_violations=0 distinct_labels=304970 (=components? yes) prop7_mismatch=0
+s=12 N=5 words=7962624 components=7154824 markfree=498856 | labelcheck: const_violations=0 distinct_labels=7154824 (=components? yes) prop7_mismatch=0
+s=13 N=3 words=17576 components=16588 markfree=4420 | labelcheck: const_violations=0 distinct_labels=16588 (=components? yes) prop7_mismatch=0
+s=13 N=4 words=456976 components=422814 markfree=57462 | labelcheck: const_violations=0 distinct_labels=422814 (=components? yes) prop7_mismatch=0
+s=15 N=3 words=27000 components=25680 markfree=6780 | labelcheck: const_violations=0 distinct_labels=25680 (=components? yes) prop7_mismatch=0
+s=15 N=4 words=810000 components=757322 markfree=101702 | labelcheck: const_violations=0 distinct_labels=757322 (=components? yes) prop7_mismatch=0
+s=20 N=3 words=64000 components=61640 markfree=16040 | labelcheck: const_violations=0 distinct_labels=61640 (=components? yes) prop7_mismatch=0
+s=10 N=6 words=64000000 components=54830672 markfree=2010302 | labelcheck: const_violations=0 distinct_labels=54830672 (=components? yes) prop7_mismatch=0
